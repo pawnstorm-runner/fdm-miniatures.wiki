@@ -25,7 +25,7 @@ Guides on printing miniatures on FDM printers.
 General printing tips and guides for printing miniatures via FDM.
 
 * Model Orientation
-* Supports
+* [Supports](https://github.com/pawnstorm-runner/fdm-miniatures/blob/main/support-settings.md)
 * Bases
 
 ### Model Creators
